@@ -1,0 +1,42 @@
+export const authors = [
+  {
+    id: 1,
+    name: "Andrea Hirata",
+    bio: "Penulis Indonesia yang terkenal dengan novel Laskar Pelangi. Lahir di Belitung dan banyak mengangkat cerita tentang kampung halamannya.",
+    photo: "/andrea-hirata-indonesian-author-portrait.png",
+    birthYear: 1967,
+    books: ["Laskar Pelangi", "Sang Pemimpi", "Edensor", "Maryamah Karpov"],
+  },
+  {
+    id: 2,
+    name: "Pramoedya Ananta Toer",
+    bio: "Sastrawan Indonesia terbesar yang dikenal dengan Tetralogi Buru. Penulis yang vokal dalam kritik sosial dan sejarah Indonesia.",
+    photo: "/pramoedya-ananta-toer-indonesian-author-portrait.png",
+    birthYear: 1925,
+    books: ["Bumi Manusia", "Anak Semua Bangsa", "Jejak Langkah", "Rumah Kaca"],
+  },
+  {
+    id: 3,
+    name: "Habiburrahman El Shirazy",
+    bio: "Penulis novel religi Indonesia yang populer. Lulusan Al-Azhar University yang banyak menulis tentang nilai-nilai Islam.",
+    photo: "/habiburrahman-el-shirazy-indonesian-religious-auth.png",
+    birthYear: 1976,
+    books: ["Ayat-Ayat Cinta", "Dalam Mihrab Cinta", "Ketika Cinta Berbuah Surga"],
+  },
+  {
+    id: 4,
+    name: "Ahmad Fuadi",
+    bio: "Jurnalis dan penulis Indonesia yang terkenal dengan trilogi Negeri 5 Menara. Alumni pondok pesantren yang mengangkat nilai-nilai pendidikan.",
+    photo: "/ahmad-fuadi-indonesian-author-journalist.png",
+    birthYear: 1972,
+    books: ["Negeri 5 Menara", "Ranah 3 Warna", "Rantau 1 Muara"],
+  },
+  {
+    id: 5,
+    name: "Dee Lestari",
+    bio: "Penulis dan musisi Indonesia yang dikenal dengan karya-karya kontemporer. Penulis yang mengeksplorasi tema-tema modern dan psikologi.",
+    photo: "/dee-lestari-indonesian-contemporary-author.png",
+    birthYear: 1976,
+    books: ["Perahu Kertas", "Madre", "Rectoverso", "Aroma Karsa"],
+  },
+]
